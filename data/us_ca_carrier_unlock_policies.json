@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "title": "2026 North America Carrier SIM-Lock, GSX Policy & IMEI Verification Reference",
+  "publisher": "iUnlockMobile",
+  "affiliation_disclosure": "Maintained by iUnlockMobile; not GSMA, Apple, a regulator or a carrier. Commercial links lead to the maintainer.",
+  "date_modified": "2026-11-28",
+  "source_review_date": "2026-11-28",
+  "source_review_scope": "Six carrier/regulatory rows reviewed; Straight Talk remains unverified. Product latency and unlock price range not independently verified.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "policies": [
+    {
+      "carrier": "AT&T",
+      "country": "US",
+      "minimum_days": 60,
+      "day_count_caveat": "Read plan and cohort conditions; null means not reducible to a single day count.",
+      "postpaid": "More than 60 days since purchase; paid off; account current; not active on another account.",
+      "prepaid": "12 months paid service under the current published policy.",
+      "keypad_code_existence": "No iPhone keypad code; Android method depends on model.",
+      "official_portal_url": "https://www.att.com/support/article/wireless/KM1008728/",
+      "live_imei_diagnostic_endpoint": "https://iunlockmobile.com/services/unlock/us/att",
+      "review_status": "reviewed",
+      "last_policy_verified": "2026-11-28",
+      "source_accessed": "2026-11-28",
+      "exceptions": "Lost/stolen/fraud restrictions and military exceptions may apply; consult official policy."
+    },
+    {
+      "carrier": "T-Mobile",
+      "country": "US",
+      "minimum_days": 40,
+      "day_count_caveat": "Read plan and cohort conditions; null means not reducible to a single day count.",
+      "postpaid": "40 days active on requesting line; paid in full; account in good standing.",
+      "prepaid": "365 days; alternative: more than $100 refills per active line and purchase over 14 days ago; limit 2 unlocks per line in 12 months.",
+      "keypad_code_existence": "Remote unlock where supported; otherwise carrier instructions.",
+      "official_portal_url": "https://www.t-mobile.com/responsibility/consumer-info/policies/sim-unlock-policy",
+      "live_imei_diagnostic_endpoint": "https://iunlockmobile.com/check/t-mobile-us",
+      "review_status": "reviewed",
+      "last_policy_verified": "2026-11-28",
+      "source_accessed": "2026-11-28",
+      "exceptions": "Lost/stolen/fraud restrictions and military exceptions may apply; consult official policy."
+    },
+    {
+      "carrier": "Verizon",
+      "country": "US",
+      "minimum_days": null,
+      "day_count_caveat": "Read plan and cohort conditions; null means not reducible to a single day count.",
+      "postpaid": "Current: full-price purchase or financing paid off; payment security holds may apply.",
+      "prepaid": "Current: 365 paid, active days; lost/stolen/fraud exclusions. Policy page says automatic; FAQ says request. Contact Verizon if still locked.",
+      "keypad_code_existence": "No universal code. 000000 / 123456 are legacy references, not modern iPhone unlock instructions.",
+      "official_portal_url": "https://www.verizon.com/support/device-unlocking-policy/",
+      "live_imei_diagnostic_endpoint": "https://iunlockmobile.com/check/verizon-us",
+      "review_status": "reviewed",
+      "last_policy_verified": "2026-11-28",
+      "source_accessed": "2026-11-28",
+      "exceptions": "Lost/stolen/fraud restrictions and military exceptions may apply; consult official policy.",
+      "historical_cohort": {
+        "activation_before": "2026-01-27",
+        "days": 60,
+        "source": "https://www.verizon.com/support/device-locking-faqs/",
+        "note": "Historical Verizon cohort; not a universal current C-Block 60-day rule."
+      }
+    },
+    {
+      "carrier": "Cricket",
+      "country": "US",
+      "minimum_days": null,
+      "day_count_caveat": "Read plan and cohort conditions; null means not reducible to a single day count.",
+      "postpaid": "Not applicable: prepaid service.",
+      "prepaid": "Bought before 2026-07-01: six months paid service (not an exact 180-day rule). Bought on/after: 365 paid days.",
+      "keypad_code_existence": "iPhone: carrier request; Android: supported app or carrier instructions.",
+      "official_portal_url": "https://www.cricketwireless.com/support/account-management/device-unlock",
+      "live_imei_diagnostic_endpoint": "https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status",
+      "review_status": "reviewed",
+      "last_policy_verified": "2026-11-28",
+      "source_accessed": "2026-11-28",
+      "exceptions": "Lost/stolen/fraud restrictions and military exceptions may apply; consult official policy."
+    },
+    {
+      "carrier": "Metro by T-Mobile",
+      "country": "US",
+      "minimum_days": 365,
+      "day_count_caveat": "Read plan and cohort conditions; null means not reducible to a single day count.",
+      "postpaid": "Not applicable: prepaid service.",
+      "prepaid": "365 days since activation; sold by Metro; not lost, stolen or blocked.",
+      "keypad_code_existence": "Remote unlock on supported models; otherwise follow carrier notification.",
+      "official_portal_url": "https://www.metrobyt-mobile.com/terms-and-conditions/phone-unlock-policy",
+      "live_imei_diagnostic_endpoint": "https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status",
+      "review_status": "reviewed",
+      "last_policy_verified": "2026-11-28",
+      "source_accessed": "2026-11-28",
+      "exceptions": "Lost/stolen/fraud restrictions and military exceptions may apply; consult official policy."
+    },
+    {
+      "carrier": "Straight Talk",
+      "country": "US",
+      "minimum_days": null,
+      "day_count_caveat": "Read plan and cohort conditions; null means not reducible to a single day count.",
+      "postpaid": "Not applicable: prepaid service.",
+      "prepaid": "Not verified in this edition: official portal rendered only a loading screen. Do not assume a universal 60-day or 365-day rule.",
+      "keypad_code_existence": "Model and policy cohort must be confirmed with the official portal.",
+      "official_portal_url": "https://www.straighttalk.com/device/device-unlock",
+      "live_imei_diagnostic_endpoint": "https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status",
+      "review_status": "unverified",
+      "last_policy_verified": null,
+      "source_accessed": "2026-11-28",
+      "exceptions": "Lost/stolen/fraud restrictions and military exceptions may apply; consult official policy."
+    },
+    {
+      "carrier": "Canada — Wireless Code",
+      "country": "CA",
+      "minimum_days": 0,
+      "day_count_caveat": "Read plan and cohort conditions; null means not reducible to a single day count.",
+      "postpaid": "Devices supplied by covered Canadian providers must be unlocked; previously supplied locked devices unlocked on request without charge.",
+      "prepaid": "The unlocking rule applies to covered wireless services; it does not force a US carrier to unlock an imported phone.",
+      "keypad_code_existence": "No universal code; older models may need provider-specific instructions.",
+      "official_portal_url": "https://crtc.gc.ca/eng/archive/2017/2017-200.htm",
+      "live_imei_diagnostic_endpoint": "https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status",
+      "review_status": "reviewed",
+      "last_policy_verified": "2026-11-28",
+      "source_accessed": "2026-11-28",
+      "exceptions": "Lost/stolen/fraud restrictions and military exceptions may apply; consult official policy."
+    }
+  ],
+  "sources": {
+    "att": "https://www.att.com/support/article/wireless/KM1008728/",
+    "tmobile": "https://www.t-mobile.com/responsibility/consumer-info/policies/sim-unlock-policy",
+    "verizon": "https://www.verizon.com/support/device-unlocking-policy/",
+    "verizon_history": "https://www.verizon.com/support/device-locking-faqs/",
+    "cricket": "https://www.cricketwireless.com/support/account-management/device-unlock",
+    "metro": "https://www.metrobyt-mobile.com/terms-and-conditions/phone-unlock-policy",
+    "straighttalk": "https://www.straighttalk.com/device/device-unlock",
+    "canada": "https://crtc.gc.ca/eng/archive/2017/2017-200.htm",
+    "apple_unlock": "https://support.apple.com/en-us/109316",
+    "apple_imei": "https://support.apple.com/en-us/108037",
+    "apple_esim": "https://support.apple.com/en-us/118569",
+    "apple_mdm": "https://support.apple.com/en-us/102291",
+    "gsma": "https://imeidb.gsma.com/imei/resources/documents/TS.06%20v26.0.pdf",
+    "swappa": "https://swappa.com/imei",
+    "ctia": "https://stolenphonechecker.org/spc/consumer",
+    "imeiinfo": "https://www.imei.info/",
+    "bestbuy": "https://www.bestbuy.com/wireless/activation-guide/render/activation-summary",
+    "ium": "https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status"
+  },
+  "commercial_claims": {
+    "carrier_lite": {
+      "url": "https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status",
+      "price_usd": 1.79,
+      "delivery_label": "Instant",
+      "latency_under_five_seconds_verified": false,
+      "mdm_included": false,
+      "financing_balance_included": false,
+      "note": "Price and fields observed on product page; no order or timing benchmark performed."
+    },
+    "us_unlock": {
+      "url": "https://iunlockmobile.com/services/unlock/us",
+      "owner_supplied_price_range_usd": [
+        8.4,
+        20.99
+      ],
+      "verified": false,
+      "note": "Owner-supplied range; page retrieval failed. Not a universal flat rate or unlock guarantee."
+    }
+  }
+}
