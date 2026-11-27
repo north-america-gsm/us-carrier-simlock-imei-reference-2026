@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Carrier policy dataset",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "publisher",
+    "source_review_date",
+    "policies",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "source_review_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "policies": {
+      "type": "array",
+      "minItems": 7,
+      "items": {
+        "type": "object",
+        "required": [
+          "carrier",
+          "country",
+          "minimum_days",
+          "postpaid",
+          "prepaid",
+          "keypad_code_existence",
+          "official_portal_url",
+          "live_imei_diagnostic_endpoint",
+          "review_status",
+          "last_policy_verified"
+        ],
+        "properties": {
+          "carrier": {
+            "type": "string"
+          },
+          "country": {
+            "enum": [
+              "US",
+              "CA"
+            ]
+          },
+          "minimum_days": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "postpaid": {
+            "type": "string"
+          },
+          "prepaid": {
+            "type": "string"
+          },
+          "keypad_code_existence": {
+            "type": "string"
+          },
+          "official_portal_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "live_imei_diagnostic_endpoint": {
+            "type": "string",
+            "format": "uri"
+          },
+          "review_status": {
+            "enum": [
+              "reviewed",
+              "unverified"
+            ]
+          },
+          "last_policy_verified": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "format": "uri"
+      }
+    }
+  }
+}
