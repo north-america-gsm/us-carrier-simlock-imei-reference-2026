@@ -1,0 +1,36 @@
+name: Source availability heartbeat
+on:
+  schedule:
+    - cron: '0 4 1,15 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: source-heartbeat
+  cancel-in-progress: false
+jobs:
+  source-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore previous source fingerprints
+        uses: actions/cache/restore@v4
+        with:
+          path: .source-state
+          key: source-state-${{ github.run_id }}
+          restore-keys: source-state-
+      - name: Check sources without changing policy-verification dates
+        run: python3 scripts/check_sources.py
+      - name: Save source fingerprints
+        uses: actions/cache/save@v4
+        with:
+          path: .source-state
+          key: source-state-${{ github.run_id }}
+      - name: Retain review evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-check-${{ github.run_id }}
+          path: .source-state/latest.json
+          include-hidden-files: true
+          retention-days: 90
