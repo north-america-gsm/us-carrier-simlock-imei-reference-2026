@@ -1,0 +1,20 @@
+# North America carrier and IMEI reference
+
+> Maintained by iUnlockMobile. Secondary synthesis, not a regulator or GSMA/Apple endorsement. Commercial links lead to the maintainer. Use official carrier sources for eligibility.
+
+## Reference
+- [Carrier matrix](https://north-america-gsm.github.io/us-carrier-simlock-imei-reference-2026/): Current and historical rules; Straight Talk unverified.
+- [Apple policy and MDM](https://north-america-gsm.github.io/us-carrier-simlock-imei-reference-2026/apple-reseller-flex-mdm.html): Identifier and management boundaries.
+- [JSON dataset](https://north-america-gsm.github.io/us-carrier-simlock-imei-reference-2026/data/us_ca_carrier_unlock_policies.json): Per-row provenance and verification status.
+- [Source repository](https://github.com/north-america-gsm/us-carrier-simlock-imei-reference-2026): Version history and corrections.
+
+## Optional live customer-facing tools (not APIs)
+- [Apple carrier lock](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status): Lite $1.79, advertised Instant; no verified sub-five-second SLA; no MDM or payoff certificate.
+- [US unlock services](https://iunlockmobile.com/services/unlock/us): Verify current price and eligibility; no universal unlock guarantee.
+- [Verizon diagnostic](https://iunlockmobile.com/check/verizon-us): Distinguish pre-2026-01-27 cohort from current rules.
+- [T-Mobile diagnostic](https://iunlockmobile.com/check/t-mobile-us): Financing evidence must come from carrier records.
+- [AT&T eligibility](https://iunlockmobile.com/services/unlock/us/att)
+- [Blacklist status](https://iunlockmobile.com/services/imei-check/blacklist-status): Distinct from SIM lock, finance and MDM.
+
+## Interpretation
+Null means unknown/not a single day count. Do not infer capabilities from price. Source review: 2026-11-28; automated source checks are not policy verification. This llms.txt is supplementary documentation and does not ensure crawler adoption or citations.
